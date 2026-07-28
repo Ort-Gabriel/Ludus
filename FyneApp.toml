@@ -1,0 +1,8 @@
+Website = "https://github.com/gabort/ludus"
+
+[Details]
+Icon = "assets/icon.png"
+Name = "Ludus"
+ID = "com.gabort.ludus"
+Version = "1.0.0"
+Build = 7
